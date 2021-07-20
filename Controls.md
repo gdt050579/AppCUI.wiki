@@ -1,3 +1,3 @@
 List of AppCUI supported controls
-* Button
+* Button[Arbitrary Link Text](Button)
 * Label
